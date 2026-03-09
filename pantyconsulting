@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Panty Consulting | HST • Elétrica • Canalização</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+<!-- MENU -->
+
+<header class="bg-white shadow-lg sticky top-0 z-50">
+
+<div class="container mx-auto flex justify-between items-center p-4">
+
+<img src="logo.png" class="h-12">
+
+<nav class="hidden md:flex space-x-6 font-semibold uppercase text-sm">
+
+<a href="#inicio" class="hover:text-blue-600">Início</a>
+<a href="#sobre" class="hover:text-blue-600">Sobre</a>
+<a href="#servicos" class="hover:text-blue-600">Serviços</a>
+<a href="#contacto" class="hover:text-blue-600">Contacto</a>
+
+</nav>
+
+<a href="https://wa.me/258862710783"
+class="bg-green-600 text-white px-4 py-2 rounded-lg font-bold hover:bg-green-700">
+
+<i class="fab fa-whatsapp"></i> WhatsApp
+
+</a>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section id="inicio"
+class="bg-gradient-to-r from-blue-900 to-slate-800 text-white py-28 text-center">
+
+<div class="container mx-auto px-6">
+
+<img src="logo.png" class="mx-auto mb-8 w-56">
+
+<h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+
+Soluções Técnicas Profissionais
+
+</h2>
+
+<p class="max-w-2xl mx-auto text-lg text-gray-200 mb-8">
+
+Especialistas em **Higiene e Segurança no Trabalho,
+Instalações Elétricas e Canalização**
+na cidade da **Matola**.
+
+</p>
+
+<a href="#contacto"
+class="bg-yellow-500 text-black px-8 py-4 rounded-full font-bold hover:scale-105 transition">
+
+Pedir Orçamento
+
+</a>
+
+</div>
+
+</section>
+
+<!-- SOBRE -->
+
+<section id="sobre" class="py-20 container mx-auto px-6">
+
+<div class="grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+
+<h3 class="text-3xl font-bold mb-6">
+
+Sobre a Panty Consulting
+
+</h3>
+
+<p class="text-gray-600 text-lg mb-4">
+
+A **Panty Consulting** oferece serviços profissionais nas áreas de:
+
+• Higiene e Segurança no Trabalho (HST)  
+• Instalações elétricas  
+• Canalização
+
+</p>
+
+<p class="text-gray-600 text-lg">
+
+Nosso objetivo é garantir **segurança, qualidade e eficiência**
+em todos os projetos realizados.
+
+</p>
+
+</div>
+
+<img src="logo.png" class="rounded-xl shadow-xl">
+
+</div>
+
+</section>
+
+<!-- SERVIÇOS -->
+
+<section id="servicos" class="bg-gray-100 py-20">
+
+<div class="container mx-auto px-6">
+
+<h3 class="text-3xl font-bold text-center mb-14">
+
+Nossos Serviços
+
+</h3>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+
+<i class="fas fa-hard-hat text-5xl text-green-500 mb-6"></i>
+
+<h4 class="text-xl font-bold mb-3">
+
+Consultoria HST
+
+</h4>
+
+<p class="text-gray-600">
+
+Auditorias de segurança, planos de prevenção de riscos
+e formação profissional.
+
+</p>
+
+</div>
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+
+<i class="fas fa-bolt text-5xl text-yellow-500 mb-6"></i>
+
+<h4 class="text-xl font-bold mb-3">
+
+Instalações Elétricas
+
+</h4>
+
+<p class="text-gray-600">
+
+Montagem de quadros elétricos,
+instalação residencial e manutenção técnica.
+
+</p>
+
+</div>
+
+<div class="bg-white p-8 rounded-xl shadow-lg text-center">
+
+<i class="fas fa-faucet text-5xl text-blue-500 mb-6"></i>
+
+<h4 class="text-xl font-bold mb-3">
+
+Canalização
+
+</h4>
+
+<p class="text-gray-600">
+
+Instalação de sistemas de água,
+reparação de fugas e manutenção geral.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="py-20">
+
+<div class="max-w-xl mx-auto bg-white p-10 rounded-xl shadow-xl">
+
+<h3 class="text-2xl font-bold text-center mb-6">
+
+Solicitar Orçamento
+
+</h3>
+
+<form class="space-y-4">
+
+<input type="text"
+placeholder="Seu nome"
+class="w-full border p-3 rounded-lg">
+
+<input type="email"
+placeholder="Seu email"
+class="w-full border p-3 rounded-lg">
+
+<textarea
+placeholder="Descreva o serviço"
+class="w-full border p-3 rounded-lg h-32">
+
+</textarea>
+
+<button
+class="w-full bg-blue-900 text-white p-3 rounded-lg font-bold hover:bg-blue-700">
+
+Enviar Pedido
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer class="bg-slate-900 text-white py-12 text-center">
+
+<img src="logo.png" class="mx-auto w-32 mb-6">
+
+<p class="mb-2">
+
+<strong>Leonardo Doho</strong>
+
+</p>
+
+<p>
+
+<i class="fas fa-phone"></i>
++258 86 271 0783
+
+</p>
+
+<p>
+
+<i class="fas fa-envelope"></i>
+leonardodoho0@gmail.com
+
+</p>
+
+<p class="text-gray-400 mt-6 text-sm">
+
+© 2026 Panty Consulting
+
+</p>
+
+</footer>
+
+<!-- BOTÃO WHATSAPP -->
+
+<a href="https://wa.me/258862710783"
+class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full text-2xl shadow-lg">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+</body>
+</html>
